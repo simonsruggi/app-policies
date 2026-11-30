@@ -8,7 +8,7 @@ StockDock ("the App") is developed by Simone Ruggiero and is available for iPhon
 
 ## Data Collection
 
-**StockDock does not collect, store, or share any personal data.** There is no account, no sign-in and no backend of ours. We receive nothing from the App.
+**StockDock does not collect, store, or share any personal data.** There is no account and no sign-in. The App sends us nothing about you or your portfolio. The only request it makes to our website is described under "Updates and Year in Review (Mac)".
 
 Your watchlist, portfolios, holdings, price alerts, snapshots and settings are stored **on your device**, in the App's own storage. On iPhone, deleting the App removes them. On Mac they are kept in `~/Library/Application Support/StockDock/data.json`: to delete everything, quit the App, delete it from `/Applications` and remove `~/Library/Application Support/StockDock`.
 
@@ -22,7 +22,7 @@ On Mac, if you turn on overnight and weekend prices (off by default), the App al
 
 ## Updates and Year in Review (Mac)
 
-The Mac version checks for updates by downloading its public update feed from GitHub (`raw.githubusercontent.com`). From the same address it downloads a small public file that says whether to show the year in review, at launch and about once an hour. GitHub sees these requests like any other download, including your IP address; the App adds no identifier and sends no information about your portfolio. The year in review itself is created on your Mac and leaves it only if you copy, save or share it.
+The Mac version checks for updates by downloading its public update feed from GitHub (`raw.githubusercontent.com`). At launch and about every 15 minutes it also asks our website (`stockdockapp.com`, hosted by Cloudflare) whether to show the year in review. As with any web request, Cloudflare sees your IP address and technical request data, such as the app name and version. The App adds no identifier and sends no information about your portfolio. The year in review itself is created on your Mac and leaves it only if you copy, save or share it.
 
 ## Notifications
 
