@@ -1,6 +1,6 @@
 # Privacy Policy — StockDock
 
-**Last updated: September 30, 2026**
+**Last updated: November 30, 2026**
 
 ## Overview
 
@@ -18,9 +18,11 @@ To show quotes, live prices, charts, search results and currency exchange rates,
 
 If you enable the news tab, headlines are fetched from the same Yahoo Finance search endpoint.
 
-## Updates (Mac)
+On Mac, if you turn on overnight and weekend prices (off by default), the App also requests prices from the public **Hyperliquid** API (`api.hyperliquid.xyz`). As with any web request, Hyperliquid sees your IP address and which markets are requested. It does not receive how many shares you hold or what your positions are worth.
 
-The Mac version checks for updates by downloading its public update feed from GitHub (`raw.githubusercontent.com`). GitHub sees the request like any other download; the App adds no identifier.
+## Updates and Year in Review (Mac)
+
+The Mac version checks for updates by downloading its public update feed from GitHub (`raw.githubusercontent.com`). From the same address it downloads a small public file that says whether to show the year in review, at launch and about once an hour. GitHub sees these requests like any other download, including your IP address; the App adds no identifier and sends no information about your portfolio. The year in review itself is created on your Mac and leaves it only if you copy, save or share it.
 
 ## Notifications
 
