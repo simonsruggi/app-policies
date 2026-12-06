@@ -5,6 +5,7 @@ Privacy Policies and Terms of Use for our apps.
 ## Apps
 
 - [Esame Guida Turistica 2026 — Privacy Policy](quizguidaturistica/PRIVACY.md)
+- [Esame Patente 2027 — Privacy Policy](esamepatente/PRIVACY.md)
 - [Esame Patente Nautica — Privacy Policy](esamenautica/PRIVACY.md)
 - [FarmaStock — Privacy Policy](farmastock/PRIVACY.md) · [Terms of Use](farmastock/TERMS.md)
 - [PhotoTrim — Privacy Policy](phototrim/PRIVACY.md)
