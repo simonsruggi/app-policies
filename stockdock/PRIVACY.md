@@ -1,6 +1,6 @@
 # Privacy Policy — StockDock
 
-**Last updated: November 30, 2026**
+**Last updated: December 9, 2026**
 
 ## Overview
 
@@ -11,6 +11,12 @@ StockDock ("the App") is developed by Simone Ruggiero and is available for iPhon
 **StockDock does not collect, store, or share any personal data.** There is no account and no sign-in. The App sends us nothing about you or your portfolio. The only request it makes to our website is described under "Updates and Year in Review (Mac)".
 
 Your watchlist, portfolios, holdings, price alerts, snapshots and settings are stored **on your device**, in the App's own storage. On iPhone, deleting the App removes them. On Mac they are kept in `~/Library/Application Support/StockDock/data.json`: to delete everything, quit the App, delete it from `/Applications` and remove `~/Library/Application Support/StockDock`.
+
+## Optional iCloud Sync
+
+You can turn on **Sync with iCloud** (off by default) to keep the iPhone and Mac versions in sync. When it is on, your watchlist, portfolios, holdings and settings (including the Discord/Slack webhook URL, if you set one) are stored in **your own private iCloud database** through Apple's CloudKit, under your Apple Account. We cannot see or access this data: it is governed by [Apple's privacy policy](https://www.apple.com/legal/privacy/). Price alerts and snapshots stay on each device.
+
+Turning sync off stops it on that device and keeps your data there. To delete the copy in iCloud, open Settings on your iPhone → your name → iCloud → Manage Storage (or System Settings → Apple Account → iCloud → Manage on Mac) and delete the StockDock data.
 
 ## Market Data
 
@@ -29,13 +35,13 @@ The Mac version checks for updates by downloading its public update feed from Gi
 Price and portfolio alerts are evaluated on your device and delivered as **local notifications**. We do not send push notifications from any server.
 
 ### Optional Discord / Slack mirroring
-You can optionally enter a Discord or Slack webhook URL to mirror your alerts to a channel of your choice. If you do, the App posts the alert text (symbol, price, threshold) directly from your device to the URL you provided. The webhook URL is stored on your device only; we never see it, and the feature is off unless you turn it on.
+You can optionally enter a Discord or Slack webhook URL to mirror your alerts to a channel of your choice. If you do, the App posts the alert text (symbol, price, threshold) directly from your device to the URL you provided. The webhook URL is stored on your device (and in your private iCloud, if you turn on iCloud Sync); we never see it, and the feature is off unless you turn it on.
 
 ## What the App Does NOT Do
 
 - No analytics, crash-reporting or usage-tracking SDKs
 - No advertising identifiers (no IDFA) and no cross-app tracking
-- No account, no cloud sync of your portfolios to our servers
+- No account, and your portfolios are never sent to our servers (the optional iCloud Sync uses your own iCloud)
 - No selling or sharing of data with third parties
 
 ## In-App Purchases
