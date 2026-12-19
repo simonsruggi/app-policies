@@ -1,6 +1,6 @@
 # Privacy Policy — Tagliacorto
 
-**Ultimo aggiornamento:** 19 dicembre 2026
+**Ultimo aggiornamento:** 20 dicembre 2026
 
 ## Introduzione
 
@@ -13,6 +13,8 @@ Tagliacorto ("l'App") è sviluppata da Simone Ruggiero. È un editor video che m
 - I video che scegli dalla libreria vengono copiati nella memoria dell'App sul dispositivo, insieme ai progetti, alle immagini e alla musica che aggiungi. Non vengono inclusi nel backup iCloud dell'App.
 - La **trascrizione del parlato** avviene sul dispositivo con il riconoscimento vocale di Apple (framework Speech). La prima volta iOS può scaricare il modello della lingua scelta: l'audio dei video non viene inviato a noi.
 - Le scelte di montaggio (frasi da togliere, momenti migliori, titoli) sono fatte sul dispositivo da Apple Intelligence (framework FoundationModels), se disponibile sul tuo iPhone.
+- La **riquadratura automatica** ("Segui il volto") trova la posizione dei volti nei fotogrammi sul dispositivo, con il framework Vision di Apple: serve solo a centrare l'inquadratura, non riconosce chi è la persona e non salva niente oltre alla posizione orizzontale usata per il ritaglio.
+- La **voce fuori campo** si registra con il microfono solo quando tocchi il pulsante di registrazione; il file resta nel progetto sul dispositivo.
 - L'App aggiunge alla libreria Foto solo i video che esporti, con il permesso di sola aggiunta: non legge la tua libreria oltre ai video che scegli tu.
 - Le notifiche che avvisano quando un'elaborazione è finita sono locali, generate dal dispositivo.
 
