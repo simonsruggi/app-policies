@@ -9,6 +9,7 @@ Privacy Policies and Terms of Use for our apps.
 - [Esame Patente Nautica — Privacy Policy](esamenautica/PRIVACY.md)
 - [FarmaStock — Privacy Policy](farmastock/PRIVACY.md) · [Terms of Use](farmastock/TERMS.md)
 - [Novemesi — Privacy Policy](novemesi/PRIVACY.md) · [Support](novemesi/SUPPORT.md)
+- [Tagliacorto — Privacy Policy](tagliacorto/PRIVACY.md) · [Support](tagliacorto/SUPPORT.md)
 - [PhotoTrim — Privacy Policy](phototrim/PRIVACY.md)
 - [Scirocco — Privacy Policy](scirocco/PRIVACY.md) · [Terms of Use](scirocco/TERMS.md) · [Account & Data Deletion](scirocco/DELETE.md)
 - [Smetto — Privacy Policy](smetto/PRIVACY.md)
