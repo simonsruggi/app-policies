@@ -13,7 +13,7 @@ We typically respond within 24-48 hours.
 ## Frequently Asked Questions
 
 ### How does the app work?
-Spin the wheel to discover fun activity ideas for your evening! You can filter by category, budget, and distance.
+Spin the wheel to discover fun activity ideas for your evening! You can filter by category and budget.
 
 ### What does Premium include?
 Premium unlocks unlimited spins, unlimited favorites, and personalized suggestions.
@@ -25,7 +25,7 @@ Go to **Settings > Apple ID > Subscriptions** on your iPhone to manage or cancel
 Open the app, go to Settings, and tap "Restore Purchases".
 
 ### Does the app use my location?
-Only if you allow it — your location is used to show nearby activity suggestions and calculate distances. It's processed entirely on your device and never sent to any server.
+No. Starting with version 1.7.2 the app does not ask for your location. Earlier versions processed it entirely on your device and never sent it to any server.
 
 ### How do I delete my data?
 All data is stored locally on your device. Deleting the app removes all your data (favorites, custom ideas, preferences).

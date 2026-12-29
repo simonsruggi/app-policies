@@ -1,6 +1,6 @@
 # Privacy Policy — Stasera: Cosa Fare Insieme
 
-**Last updated: September 14, 2026**
+**Last updated: December 29, 2026**
 
 ## Overview
 
@@ -8,12 +8,11 @@ Stasera: Cosa Fare Insieme ("the App") is developed by Simone Ruggiero. This Pri
 
 ## Information We Collect
 
-The App does **not** collect, store, or share any personal data. There is no account and no backend of ours. The only network requests the App makes are to Apple Maps (to show the map of a suggested place) and to subscription management (see below).
+The App does **not** collect, store, or share any personal data. There is no account and no backend of ours. The only network requests the App makes are for subscription management and to check whether an update is available on the App Store.
 
 ### Location Data
-- Your device location is used **only** to sort suggested ideas by proximity and show you the distance to them.
-- Location is processed **locally on your device** and is **never sent to our servers**. When a map is shown, Apple Maps loads the map tiles for that area under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
-- You can use the App without granting location access.
+- Starting with version 1.7.2, the App does **not** request or use your location.
+- Earlier versions could ask for permission to use it. If you granted it, your location was processed **locally on your device** and was **never sent to our servers**. You can revoke that permission at any time in iOS Settings.
 
 ### Your Content
 - Favourites, custom ideas, your diary of past evenings and any photo you attach to a diary entry or custom idea are stored **locally on your device**. Photos are picked with the system picker (the App has no access to the rest of your library) and a resized copy is kept inside the App.
