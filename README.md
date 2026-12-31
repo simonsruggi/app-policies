@@ -4,6 +4,7 @@ Privacy Policies and Terms of Use for our apps.
 
 ## Apps
 
+- [Casa Planner — Privacy Policy](casaplanner/PRIVACY.md) · [Support](casaplanner/SUPPORT.md)
 - [Esame Guida Turistica 2026 — Privacy Policy](quizguidaturistica/PRIVACY.md)
 - [Esame Patente 2027 — Privacy Policy](esamepatente/PRIVACY.md)
 - [Esame Patente Nautica — Privacy Policy](esamenautica/PRIVACY.md)
