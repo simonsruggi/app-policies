@@ -29,6 +29,10 @@ La richiesta passa dal nostro server, ospitato da Cloudflare, e viene elaborata 
 
 Per evitare abusi, il nostro server verifica con il servizio App Attest di Apple che la richiesta arrivi da una copia autentica dell'App. Conserva a questo scopo una chiave generata casualmente per l'installazione e il numero di richieste fatte, senza collegarli alla tua identità. Come ogni servizio internet, Cloudflare tratta l'indirizzo IP per trasmettere e proteggere le comunicazioni.
 
+## Il tuo nome
+
+Alla prima apertura puoi scrivere il tuo nome, se vuoi. Resta sull'iPhone e serve solo a rivolgersi a te nell'App: non viene inviato a noi né ad altri. Si cambia o si cancella in Impostazioni.
+
 ## Acquisti in-app
 
 L'App offre abbonamenti Premium (settimanale e annuale) gestiti tramite Apple e RevenueCat. I pagamenti sono elaborati esclusivamente da Apple: non abbiamo accesso ai dati di pagamento.
