@@ -1,6 +1,6 @@
 # Privacy Policy — Social
 
-**Ultimo aggiornamento:** 30 dicembre 2026
+**Ultimo aggiornamento:** 31 dicembre 2026
 
 ## Introduzione
 
@@ -12,11 +12,12 @@ Social ("il Servizio") è sviluppato da Simone Ruggiero, titolare del trattament
 - **Pagina Facebook**, solo se la colleghi: identificativo, nome e autorizzazione a pubblicare sulla Pagina.
 - **Contenuti**: i video che carichi o scegli dal tuo profilo, i testi, la data di uscita e l'esito della pubblicazione.
 - **Risultati dei Reel**: visualizzazioni, persone raggiunte, mi piace, numero di commenti, condivisioni, salvataggi e tempo medio di visione.
+- **Commenti ai tuoi post**: testo, nome utente di chi scrive, data e mi piace. Si leggono da Instagram quando apri la sezione Commenti e non vengono salvati.
 - **Dati tecnici**: indirizzo IP e browser, trattati da Cloudflare per consegnare le pagine e proteggere il Servizio.
 
 ## Finalità
 
-I dati servono a fornire ciò che chiedi: pubblicare i Reel all'orario scelto e mostrarti come vanno (art. 6.1.b del GDPR). I dati tecnici e gli avvisi di errore servono a tenere il Servizio sicuro e funzionante (art. 6.1.f). Non ci sono pubblicità, profilazione o vendita dei dati.
+I dati servono a fornire ciò che chiedi: pubblicare i Reel all'orario scelto, mostrarti come vanno e farti leggere i commenti (art. 6.1.b del GDPR). I dati tecnici e gli avvisi di errore servono a tenere il Servizio sicuro e funzionante (art. 6.1.f). Non ci sono pubblicità, profilazione o vendita dei dati.
 
 ## Chi riceve i dati
 
