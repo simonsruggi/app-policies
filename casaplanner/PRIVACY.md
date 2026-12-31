@@ -16,9 +16,9 @@ Non serve un account. Le case, le stanze, le misure, gli arredi e le impostazion
 
 ## Assistente online
 
-La maggior parte delle richieste all'assistente viene capita direttamente sull'iPhone. Per quelle più complesse l'App può usare un assistente online, **solo se lo consenti**: te lo chiede alla prima richiesta e puoi cambiare idea quando vuoi in Impostazioni → Assistente avanzato.
+La maggior parte delle richieste all'assistente viene capita direttamente sull'iPhone. Quelle più complesse vengono inviate a un'intelligenza artificiale esterna, fornita da **Anthropic**. Usando l'assistente accetti questo invio. Puoi disattivarlo quando vuoi in Impostazioni → Assistente avanzato: l'App continua a funzionare con quello che sa fare da sola.
 
-Se lo consenti, per ogni richiesta complessa vengono inviati:
+Per ogni richiesta complessa vengono inviati:
 
 - la frase che hai scritto o dettato e, per capire il contesto, fino alle quattro precedenti;
 - la descrizione della stanza: nome, misure, colori, porte, finestre, arredi e nomi delle stanze confinanti.
