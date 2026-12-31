@@ -16,7 +16,7 @@ Non serve un account. Le case, le stanze, le misure, gli arredi e le impostazion
 
 ## Assistente online
 
-La maggior parte delle richieste all'assistente viene capita direttamente sull'iPhone. Per quelle più complesse l'App può usare un assistente online, **solo se lo consenti**: te lo chiede la prima volta e puoi cambiare idea quando vuoi in Impostazioni → Assistente online.
+La maggior parte delle richieste all'assistente viene capita direttamente sull'iPhone. Per quelle più complesse l'App può usare un assistente online, **solo se lo consenti**: te lo chiede alla prima richiesta e puoi cambiare idea quando vuoi in Impostazioni → Assistente avanzato.
 
 Se lo consenti, per ogni richiesta complessa vengono inviati:
 
