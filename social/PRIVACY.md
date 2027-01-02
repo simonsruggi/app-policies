@@ -4,7 +4,7 @@
 
 ## Introduzione
 
-jass ("il Servizio") è sviluppato da Simone Ruggiero, titolare del trattamento, Napoli, Italia. Serve a programmare e pubblicare Reel sui propri account Instagram e sulle Pagine Facebook collegate, a mandare video come bozze ai propri account TikTok, e a leggerne i risultati. L'app registrata su Meta si chiama **spearfishing-metrics**.
+jass ("il Servizio") è sviluppato da Simone Ruggiero, titolare del trattamento, Napoli, Italia. Serve a programmare e pubblicare Reel sui propri account Instagram e sulle Pagine Facebook collegate, a mandare video come bozze ai propri account TikTok, e a leggerne i risultati.
 
 ## Dati trattati
 
