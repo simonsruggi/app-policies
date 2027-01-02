@@ -1,14 +1,14 @@
-# Termini di servizio — Social
+# Termini di servizio — jass
 
 **Ultimo aggiornamento:** 2 gennaio 2027
 
 ## Accettazione
 
-Collegando un account a Social ("il Servizio"), sviluppato da Simone Ruggiero, Napoli, Italia, accetti questi termini.
+Collegando un account a jass ("il Servizio"), sviluppato da Simone Ruggiero, Napoli, Italia, accetti questi termini.
 
 ## Cosa fa il Servizio
 
-Social programma e pubblica Reel sui tuoi account Instagram e sulle Pagine Facebook collegate, manda video come bozze ai tuoi account TikTok e ti mostra i risultati dei contenuti usciti. Su TikTok testo, visibilità, etichette e pubblicazione li decidi tu nell'app TikTok.
+jass programma e pubblica Reel sui tuoi account Instagram e sulle Pagine Facebook collegate, manda video come bozze ai tuoi account TikTok e ti mostra i risultati dei contenuti usciti. Su TikTok testo, visibilità, etichette e pubblicazione li decidi tu nell'app TikTok.
 
 Il Servizio è gratuito e al momento l'accesso è su invito.
 
