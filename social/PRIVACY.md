@@ -9,10 +9,11 @@ Social ("il Servizio") è sviluppato da Simone Ruggiero, titolare del trattament
 ## Dati trattati
 
 - **Account Instagram**: identificativo, nome utente, foto profilo, numero di follower e autorizzazione rilasciata da Instagram. La password non passa mai dal Servizio.
-- **Pagina Facebook**, solo se la colleghi: identificativo, nome e autorizzazione a pubblicare sulla Pagina.
+- **Pagina Facebook**, solo se la colleghi: identificativo, nome, numero di follower e autorizzazione a pubblicare sulla Pagina.
 - **Account TikTok**, solo se lo colleghi: identificativo, nome, nome utente, foto profilo, numero di follower e autorizzazione rilasciata da TikTok. La password non passa mai dal Servizio.
 - **Contenuti**: i video che carichi o scegli dal tuo profilo, i testi, la data di uscita e l'esito della pubblicazione.
 - **Risultati dei Reel e dei video**: visualizzazioni, persone raggiunte, mi piace, numero di commenti, condivisioni, salvataggi, tempo medio di visione e quota di chi passa oltre nei primi secondi. Da Instagram si leggono anche i Reel che pubblichi fuori dal Servizio. Da TikTok si leggono solo quelli dei video pubblici usciti dal Servizio.
+- **Reel della Pagina Facebook**: testo, link, copertina, data e numero di visualizzazioni, mi piace e commenti.
 - **Statistiche del profilo Instagram**: per ogni giorno visualizzazioni, interazioni, visite al profilo, nuovi follower e follower persi; in media, quanti follower sono online a ogni ora. Sono totali forniti da Instagram: non dicono chi sono le persone.
 - **Commenti ai tuoi post**: testo, nome utente di chi scrive, data e mi piace. Si leggono da Instagram quando apri la sezione Commenti e non vengono salvati.
 - **Dati tecnici**: indirizzo IP e browser, trattati da Cloudflare per consegnare le pagine e proteggere il Servizio.
