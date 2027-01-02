@@ -11,6 +11,7 @@ jass ("il Servizio") è sviluppato da Simone Ruggiero, titolare del trattamento,
 - **Account Instagram**: identificativo, nome utente, foto profilo, numero di follower e autorizzazione rilasciata da Instagram. La password non passa mai dal Servizio.
 - **Pagina Facebook**, solo se la colleghi: identificativo, nome, numero di follower e autorizzazione a pubblicare sulla Pagina.
 - **Account TikTok**, solo se lo colleghi: identificativo, nome, nome utente, foto profilo, numero di follower e autorizzazione rilasciata da TikTok. La password non passa mai dal Servizio.
+- **Account Google**, solo se lo colleghi per accedere: un identificativo numerico rilasciato da Google. Email, nome e password non arrivano al Servizio.
 - **Contenuti**: i video che carichi o scegli dal tuo profilo, i testi, la data di uscita e l'esito della pubblicazione.
 - **Risultati dei Reel e dei video**: visualizzazioni, persone raggiunte, mi piace, numero di commenti, condivisioni, salvataggi, tempo medio di visione e quota di chi passa oltre nei primi secondi. Da Instagram si leggono anche i Reel che pubblichi fuori dal Servizio. Da TikTok si leggono quelli di tutti i tuoi post pubblici.
 - **Reel della Pagina Facebook**: testo, link, copertina, data e numero di visualizzazioni, mi piace e commenti.
@@ -26,6 +27,7 @@ I dati servono a fornire ciò che chiedi: pubblicare i Reel o mandare le bozze a
 
 - **Meta** (Instagram e Facebook): riceve i video e i testi da pubblicare.
 - **TikTok**, solo se colleghi un account: riceve i video da mettere tra le bozze. Il testo e la pubblicazione li decidi tu nell'app TikTok.
+- **Google**, solo se accedi con Google: sa che hai fatto accesso al Servizio.
 - **Cloudflare**: ospita il Servizio, il database e i video.
 - **Discord**: quando un Reel o un video non esce, il titolare riceve un avviso con nome utente, prima riga del testo, orario ed errore. Quando una bozza arriva su TikTok, riceve nome utente, testo del video ed etichette da mettere.
 
@@ -37,12 +39,13 @@ Video, testi e risultati restano finché non vengono eliminati. I caricamenti la
 
 ## Cookie
 
-Il Servizio usa un solo cookie, `sd_session`: tiene aperto l'accesso per 30 giorni ed è necessario al funzionamento. Non ci sono cookie di statistica o di pubblicità.
+Il Servizio usa solo cookie necessari: `sd_session` tiene aperto l'accesso per 30 giorni; `sd_google` serve mentre accedi con Google e dura al massimo 10 minuti. Non ci sono cookie di statistica o di pubblicità.
 
 ## Eliminazione dei dati
 
 - **Un singolo Reel già uscito**: apri la sua scheda e scegli "Elimina dalla dashboard". Si cancellano il video, i testi e i risultati.
 - **Tutti i dati**: scrivi dalla [pagina contatti](https://simoneruggiero.com/contact) indicando il tuo nome utente Instagram o TikTok. Account, autorizzazioni, video, testi e risultati vengono cancellati entro 30 giorni.
+- **Account Google**: scollegalo dalla pagina Profili, e l'identificativo viene cancellato subito.
 - **Togliere subito l'accesso**: dalle impostazioni di Instagram (App e siti web), di Facebook (Integrazioni aziendali) e di TikTok (Sicurezza e autorizzazioni, gestione delle app).
 
 I contenuti già pubblicati restano su Instagram, Facebook e TikTok, e si eliminano da lì.
